@@ -20,11 +20,13 @@ Known Bugs:
 - If StoneBod is deleted by a Piercing attack, it will deal 10 damage to the Navi too
 - Roll does not have a separate healing method from CanDevil and WoodEnrg
 - A few effects may still occur even if totally blocked (e.g. Dodge Down)
+- Timpani blocks Melee instead of preventing it entirely
 
 Maybe Bugs:
 - GaiaSwrd does not gain power from Boost chips after it
 - GaiaSwrd does not gain power from the currently queued chip if Slotted In
 - Balloons do not benefit from Boosts
+- 0-damage attacks (GrabRvng, Panic, etc) do 10 damage to StoneBod
 
 Intentional Changes:
 - Two New Field Types: Beta Sand and Star Force Ice
