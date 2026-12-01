@@ -21,6 +21,9 @@ Known Bugs:
 - Roll does not have a separate healing method from CanDevil and WoodEnrg
 - A few effects may still occur even if totally blocked (e.g. Dodge Down)
 - Timpani blocks Melee instead of preventing it entirely
+- GrabBack does not reset dodge penalty to 0
+- GrabBack does not adjust for dodge increase (e.g. Wind)
+- NavRcycl will not activate if the Navi's turn was not an attack (e.g. HeatShdw, Handies)
 
 Maybe Bugs:
 - GaiaSwrd does not gain power from Boost chips after it
